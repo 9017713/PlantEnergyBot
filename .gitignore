@@ -1,0 +1,8 @@
+.env
+*.pyc
+__pycache__/
+bot_logs.txt
+files.json
+admins.json
+users.txt
+activity.json
